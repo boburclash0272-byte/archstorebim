@@ -1,10 +1,10 @@
 {
-  "version": "0.39.0",
-  "url": "https://raw.githubusercontent.com/boburclash0272-byte/archstorebim/dist/ArchStoreBIM-0.39.0.zip",
-  "sha256": "e20e4bbde0781d8b81b8aaa27883465841638c409c05ac057f0c10bd956e48d6",
+  "version": "0.41.0",
+  "url": "https://raw.githubusercontent.com/boburclash0272-byte/archstorebim/dist/ArchStoreBIM-0.41.0.zip",
+  "sha256": "b4612ad3110bc302ee3466851c0be3116d8f6822fb1e374f5d70e27c577bb7aa",
   "notes": {
-    "uz": "0.39.0 yangiliklari: Devor otdelkasi - yaratilgan otdelka endi asosiy devor yuziga to'g'ri yopishadi (avval yarim qalinligicha devor ichiga kirib qolardi). Vkladkalar ranglari - Windows'da fayl kengaytmasi (.rvt) ko'rsatilgan-ko'rsatilmaganidan qat'i nazar, har bir fayl vkladkalari o'z rangini oladi. Savol bo'lsa: @Bobur_architects_supportbot",
-    "ru": "Новое в 0.39.0: Отделка стен - созданная отделка теперь точно прилегает к поверхности основной стены (раньше уходила внутрь стены на половину толщины). Цвета вкладок - вкладки каждого файла получают свой цвет независимо от того, показывает ли Windows расширение файла (.rvt). Вопросы: @Bobur_architects_supportbot",
-    "en": "New in 0.39.0: Wall finishes - created finishes now sit exactly on the host wall face (previously they sank into the wall by half their thickness). Tab colours - each file's view tabs get their colour whether or not Windows shows the file extension (.rvt). Questions: @Bobur_architects_supportbot"
+    "uz": "0.41.0 yangiliklari (Yangi yil ❄): Revitda qor yog'ishi (3 xil jadallik), qor uyumi, girlyanda, Qor bobo sovg'a tashlab ketadi (bosilsa ochiladi), bayram tabrigi. Lentada «Yangi yil» tugmasi: bosish - yoqish/o'chirish, Shift + bosish - sozlamalar; Sozlamalar oynasida ham «Yangi yil» bo'limi (yoqish/o'chirish tugmasi). Effektlar alohida oqimda chiziladi - loyiha sekinlashmaydi. 15-yanvargacha ishlaydi. Savol bo'lsa: @Bobur_architects_supportbot",
+    "ru": "Новое в 0.41.0 (Новый год ❄): снегопад в Revit (3 интенсивности), сугроб, гирлянда, Дед Мороз оставляет подарок (нажмите, чтобы открыть), праздничное поздравление. Кнопка «Новый год» на ленте: нажатие - вкл./выкл., Shift + нажатие - настройки; в окне Настроек тоже есть раздел «Новый год» (кнопка вкл./выкл.). Эффекты рисуются в отдельном потоке - проект не тормозит. Работает до 15 января. Вопросы: @Bobur_architects_supportbot",
+    "en": "New in 0.41.0 (New Year ❄): snowfall in Revit (3 intensities), snow drift, garland, Santa leaves a gift (click to open), holiday greeting. «New Year» ribbon button: click - on/off, Shift + click - settings; the Settings window also has a «New Year» section (on/off button). Effects are drawn on a separate thread - the project does not slow down. Runs until 15 January. Questions: @Bobur_architects_supportbot"
   }
 }
