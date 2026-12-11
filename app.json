@@ -1,10 +1,10 @@
 {
-  "version": "0.41.0",
-  "url": "https://raw.githubusercontent.com/boburclash0272-byte/archstorebim/dist/ArchStoreBIM-0.41.0.zip",
-  "sha256": "b4612ad3110bc302ee3466851c0be3116d8f6822fb1e374f5d70e27c577bb7aa",
+  "version": "0.41.1",
+  "url": "https://raw.githubusercontent.com/boburclash0272-byte/archstorebim/dist/ArchStoreBIM-0.41.1.zip",
+  "sha256": "d09093e7b61006d3e23e64cfbb0fe2b6730ddb47e32566ba9ff13e7fa1facd74",
   "notes": {
-    "uz": "0.41.0 yangiliklari (Yangi yil ❄): Revitda qor yog'ishi (3 xil jadallik), qor uyumi, girlyanda, Qor bobo sovg'a tashlab ketadi (bosilsa ochiladi), bayram tabrigi. Lentada «Yangi yil» tugmasi: bosish - yoqish/o'chirish, Shift + bosish - sozlamalar; Sozlamalar oynasida ham «Yangi yil» bo'limi (yoqish/o'chirish tugmasi). Effektlar alohida oqimda chiziladi - loyiha sekinlashmaydi. 15-yanvargacha ishlaydi. Savol bo'lsa: @Bobur_architects_supportbot",
-    "ru": "Новое в 0.41.0 (Новый год ❄): снегопад в Revit (3 интенсивности), сугроб, гирлянда, Дед Мороз оставляет подарок (нажмите, чтобы открыть), праздничное поздравление. Кнопка «Новый год» на ленте: нажатие - вкл./выкл., Shift + нажатие - настройки; в окне Настроек тоже есть раздел «Новый год» (кнопка вкл./выкл.). Эффекты рисуются в отдельном потоке - проект не тормозит. Работает до 15 января. Вопросы: @Bobur_architects_supportbot",
-    "en": "New in 0.41.0 (New Year ❄): snowfall in Revit (3 intensities), snow drift, garland, Santa leaves a gift (click to open), holiday greeting. «New Year» ribbon button: click - on/off, Shift + click - settings; the Settings window also has a «New Year» section (on/off button). Effects are drawn on a separate thread - the project does not slow down. Runs until 15 January. Questions: @Bobur_architects_supportbot"
+    "uz": "0.41.1 — Yangi yil sovg'asi 🎁: Katalogda hamma uchun bepul «Yangi yil archasi» — o'yinchoqlar, girlyanda, yulduz va tagida 10 ta sovg'a qutichasi bilan (Katalog → «Yangi yil»). Ranglari Edit Type → Материалы dan o'zgaradi va «Скрытие линий» rejimida ham ko'rinadi. Yangi yil bilan! Savol bo'lsa: @Bobur_architects_supportbot",
+    "ru": "0.41.1 — Новогодний подарок 🎁: в Каталоге для всех бесплатная «Новогодняя ёлка» — с игрушками, гирляндой, звездой и 10 подарками под ней (Каталог → «Yangi yil»). Цвета меняются в Edit Type → Материалы и видны даже в режиме «Скрытие линий». С Новым годом! Вопросы: @Bobur_architects_supportbot",
+    "en": "0.41.1 — New Year gift 🎁: a free «New Year tree» for everyone in the Catalog — with ornaments, garland, a star and 10 gift boxes underneath (Catalog → «Yangi yil»). Colours change in Edit Type → Materials and show even in Hidden Line mode. Happy New Year! Questions: @Bobur_architects_supportbot"
   }
 }
